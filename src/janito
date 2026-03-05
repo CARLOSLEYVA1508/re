@@ -1,0 +1,36 @@
+Hola chaval
+
+class Personas{
+    edad: Integer
+    nombre: String
+    colorcabello: String
+    decirNombre():
+    habla {tu nombre}
+
+}
+
+personaJanito = new Personas(
+    edad 17
+    nombre: "janito"
+    colorcabello: "negro"
+)
+
+
+
+personaMinita = new Personas(
+    edad: 22
+    nombre: "Minita"
+    colorcabello: "rojo pasion"
+)
+
+function entrarALaCasa(persona)
+  si persona.edad > 18:
+    se pone nervioso
+    empieza a sudar
+sino:
+    te puedo cobrar un extra
+
+    
+
+  
+
